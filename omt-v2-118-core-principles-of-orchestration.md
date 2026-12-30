@@ -33,7 +33,7 @@ translation_status: beta-text-reviewed
 <li dir="rtl" lang="he">מספר ההופעות והבולטות של כל צליל, והימנעות מהכפלה יתרה של הטרצה במשולש.</li>
 <li><span dir="rtl" lang="he">הריווחים בין הקולות:</span><ul>
 <li dir="rtl" lang="he">הצפיפות הרבה ביותר נמצאת כעת באמצע הטווח.</li>
-<li dir="rtl" lang="he">שמרו על מרווחים גדולים בבס; למשל, צ׳לו וקונטרבס הכתובים באותו גובה נשמעים במרחק אוקטבה.</li>
+<li dir="rtl" lang="he">שמרו על מרווחים גדולים בבס. לדוגמה, כשכותבים לצ׳לו ולקונטרבס אותו תו, הקונטרבס נשמע אוקטבה מתחת לצ׳לו, משום שבכתיבה המקובלת הוא נשמע אוקטבה מתחת לתו הכתוב.</li>
 <li dir="rtl" lang="he">שמרו על מרווחים קטנים יותר בטווח הגבוה של מפתח סול.</li>
 <li dir="rtl" lang="he">ברגיסטרים הגבוהים ביותר יש בתזמורת פעילות רבה יותר מאשר בהקשרים אחרים; שם לרוב כדאי לחזור לריווח רחב.</li>
 </ul></li>
@@ -91,9 +91,9 @@ translation_status: beta-text-reviewed
 </ul>
 <p dir="rtl" lang="he">בחנו את <bdi dir="ltr">Vltava</bdi> של <bdi dir="ltr">Smetana</bdi>:<small class="source-references"> הפניות: <a dir="ltr" href="https://viva.pressbooks.pub/app/uploads/sites/12/2019/07/B4i-Smetana-Vltava-dovetails.pdf">[1]</a> </small></p>
 <ul>
-<li dir="rtl" lang="he">בפתיחה החלילים חופפים בצליל אחד בפעמה הראשונה. הדבר קל לנגינה ומאפשר לחלוק קו ארוך. קשת אל הפעמה הייתה יוצרת חיבור חלק יותר מסטקטו המפריד אותה. מתקבל קו זורם שפעמותיו עדיין ברורות.</li>
+<li dir="rtl" lang="he">בפתיחה החלילים מוסרים את הקו זה לזה בחפיפה של צליל אחד על הפעמה הראשונה. זהו מעבר קל לנגינה, והוא מאפשר לחלק קו ארוך בין שני נגנים. אילו נוגנו הצלילים בלגאטו עד לצליל שעל הפעמה הראשונה, המעבר היה חלק יותר; הסטקטו של אותו צליל דווקא יוצר קו זורם שהפעמות בו נשארות מובחנות.</li>
 <li dir="rtl" lang="he">עם כניסת הקלרינטים יש חלוקה הן בתוך הקבוצות והן ביניהן: החליל ממשיך והקלרינטים מצטרפים, עד לזוגות חליל <bdi dir="ltr">1</bdi> וקלרינט <bdi dir="ltr">2</bdi>, וקלרינט <bdi dir="ltr">1</bdi> וחליל <bdi dir="ltr">2</bdi>.</li>
-<li dir="rtl" lang="he">בכניסת המיתרים בתיבה <bdi dir="ltr">36</bdi> הקו עדיין מחולק, אך הקבוצות יוצרות מקצב ברור של <bdi dir="ltr">6</bdi><bdi dir="ltr">+3</bdi><bdi dir="ltr">+3</bdi>, או <bdi dir="ltr">2</bdi><bdi dir="ltr">+1</bdi><bdi dir="ltr">+1</bdi>, לאחר הדגשות מסונקפות בכלי העץ.</li>
+<li dir="rtl" lang="he">בכניסת המיתרים בתיבה <bdi dir="ltr">36</bdi> הקו עדיין מחולק, אך הקבוצות יוצרות חלוקה קצבית ברורה של <bdi dir="ltr">6+3+3</bdi>, או <bdi dir="ltr">2+1+1</bdi>, לאחר הדגשות מסונקפות בכלי העץ.</li>
 </ul>
 <p dir="rtl" lang="he">גם דגם פשוט מאפשר מגוון גדול. בפרק השני של סימפוניה <bdi dir="ltr">3</bdi> של <bdi dir="ltr">Rachmaninoff</bdi>, בסימון <bdi dir="ltr">42</bdi>, החלוקה צפופה בין אבובים, בסונים וכינורות. קישור ל־<bdi dir="ltr">IMSLP</bdi> מציג את הליווי בהקשרו. בכל שש־עשרית נכנס תפקיד, כך שכל ארבע האפשרויות מכוסות:<small class="source-references"> הפניות: <a dir="ltr" href="https://imslp.org/wiki/Symphony_No.3,_Op.44_(Rachmaninoff,_Sergei)">[1]</a> </small></p>
 <ul>

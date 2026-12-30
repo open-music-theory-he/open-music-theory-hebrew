@@ -21,7 +21,7 @@ translation_status: beta-text-reviewed
 <li dir="rtl" lang="he">מרקם מוזיקלי (musical texture) הוא הצפיפות של הקולות השונים ביצירה והיחסים ביניהם.</li>
 <li dir="rtl" lang="he">מונופוניה (monophony) מתאפיינת בקו מלודי ללא ליווי.</li>
 <li dir="rtl" lang="he">הטרופוניה (heterophony) מתאפיינת בכמה גרסאות של קו מלודי אחד הנשמעות בעת ובעונה אחת.</li>
-<li dir="rtl" lang="he">הומופוניה (homophony) מתאפיינת בכמה קולות הנעים יחד מבחינה הרמונית ובאותו קצב.</li>
+<li dir="rtl" lang="he">בהומופוניה (homophony) כמה קולות נעים יחד מבחינה הרמונית. הם יכולים לנוע במקצבים דומים, או ליצור מרקם של מלודיה וליווי גם כשמקצביהם שונים.</li>
 <li dir="rtl" lang="he">פוליפוניה (polyphony) מתאפיינת בכמה קולות בעלי קווים מלודיים ומקצבים נפרדים.</li>
 <li dir="rtl" lang="he">רוב המוזיקה אינה שומרת על מרקם יחיד, אלא יכולה לעבור בין מרקמים.</li>
 </ul>
@@ -45,7 +45,8 @@ translation_status: beta-text-reviewed
 <p><iframe allowfullscreen="allowfullscreen" frameborder="0" height="152" id="oembed-4" loading="lazy" src="https://open.spotify.com/embed/track/76Ux8146OjfnI05femAH4e?si=b00c0e77bb6444f9&amp;utm_source=oembed" style="border-radius: 12px" title="דוגמת האזנה או צפייה מן המקור" width="100%"></iframe><p class="media-availability">אם הנגן או הדוגמה אינם זמינים, אפשר להשתמש בקישור למקור. זמינות המדיה תלויה בשירות החיצוני ולא אושרה בבדיקת ניגון.<a href="https://open.spotify.com/embed/track/76Ux8146OjfnI05femAH4e?si=b00c0e77bb6444f9&amp;utm_source=oembed"> פתיחת המדיה</a></p></p>
 <p dir="rtl" lang="he" style="text-align: center">דוגמה 4. The Wind That Shakes The Barley/The Reel With The Beryle בביצוע The Chieftains; האזינו החל מ־0:50.</p>
 <h2 class="section-header" dir="rtl" id="chapter-3877-section-3" lang="he"><a id="homophony"></a>הומופוניה</h2>
-<p dir="rtl" lang="he">מרקם הומופוני מתאפיין בכמה קולות הנעים יחד מבחינה הרמונית ובאותו קצב. זהו מרקם נפוץ מאוד. לעיתים קרובות מלודיה אחת בולטת בו, והקולות האחרים משלימים את ההרמוניה. לעיתים מחלקים הומופוניה לשתי תת־קטגוריות: הומוריתמיה (homorhythm), ומלודיה וליווי (melody and accompaniment).</p>
+<p dir="rtl" lang="he">מרקם הומופוני מתאפיין בכמה קולות הנעים יחד מבחינה הרמונית, גם אם מקצביהם אינם זהים. זהו מרקם נפוץ מאוד. לעיתים קרובות מלודיה אחת בולטת בו, והקולות האחרים משלימים את ההרמוניה. לעיתים מחלקים הומופוניה לשתי תת־קטגוריות: הומוריתמיה (homorhythm), ומלודיה וליווי (melody and accompaniment).</p>
+<p dir="rtl" lang="he"><strong>הערת המתרגם:</strong> הכוונה בתיאור זה לתנועה הרמונית משותפת, לא לדרישה שכל הקולות ינועו באותו מקצב. הדמיון במקצבים מאפיין את ההומוריתמיה; במרקם של מלודיה וליווי המקצבים יכולים להיות שונים.</p>
 <h2 dir="rtl" lang="he">הומוריתמיה</h2>
 <p dir="rtl" lang="he">הומוריתמיה היא מרקם הומופוני שבו כל הקולות נעים במקצב דומה מאוד או זהה לחלוטין. היא נפוצה במיוחד ביצירות דמויות כוראל, שבהן המלודיה וההרמוניה נעות יחד באקורדים המושמעים כמקשה אחת (block chords).</p>
 <p dir="rtl" lang="he">האזינו לשש רביעיות לקרנות, מס׳ 6: כוראל (1910), מאת ניקולאי צ׳רפנין. שימו לב שהמלודיה וההרמוניה נעות ברובן יחד באקורדים, וכך נוצר מקצב משותף.</p>

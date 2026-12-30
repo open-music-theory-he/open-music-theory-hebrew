@@ -11,7 +11,7 @@ translation_batch: 16
 
 הסרטון הבא מדגים יצירת תמונה מוזיקלית ב־MuseScore, חיתוכה ב־Mac והכנסתה למסמך של מעבד תמלילים באמצעות Pages. התהליך דומה ביישומים ובפלטפורמות אחרים.
 
-<iframe title="דוגמה מוזיקלית להאזנה — יצירת תמונה מוזיקלית והכנסתה למסמך טקסט" src="http://player.vimeo.com/video/64721244" width="500" height="281" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+<iframe title="מדריך וידאו היסטורי — יצירת תמונת תווים ב־MuseScore והכנסתה למסמך ב־Pages" src="http://player.vimeo.com/video/64721244" width="500" height="281" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
 
 אפשר גם להשתמש בתוסף [Snippet creator][snippet] ל־MuseScore וליצור את התמונות ישירות מתוך היישום.
 

@@ -22,7 +22,7 @@ translation_status: beta-text-reviewed
 <li dir="rtl" lang="he">כדי להוסיף אקורד יש לשנות את הקצב ההרמוני של המהלך.</li>
 <li dir="rtl" lang="he">אפשר להוסיף לפני אקורד את <bdi dir="ltr">V⁷</bdi> השניוני שלו.</li>
 <li dir="rtl" lang="he">אפשר לקשט אקורד באיכות דומיננטית באמצעות <bdi dir="ltr">ii⁷</bdi> שניוני, כמו בסכמת <bdi dir="ltr">ii–V–I</bdi>. הקדמת אקורד <bdi dir="ltr">mi7</bdi> או ø<bdi dir="ltr">7</bdi> ששורשו קווינטה מעל הדומיננטה יוצרת תחושת <bdi dir="ltr">ii–V</bdi>.</li>
-<li dir="rtl" lang="he">ספטאקורדים מוקטנים בעלי צליל משותף, <bdi dir="ltr">CT°⁷</bdi>, יוצרים תנועת שכנים בקולות המקשטים את האקורד. שורש אקורד הפתרון נשמר תמיד כצליל ב־<bdi dir="ltr">CT°⁷</bdi>, ומכאן שמו. לפרטים על שימושו במוזיקה קלאסית מערבית, עיינו בפרק על אקורדים בעלי צליל משותף.<small class="source-references"> הפניות: <a dir="ltr" href="omt-v2-068-common-tone-chords.md" title="פרק במהדורה העברית">[1]</a> </small></li>
+<li dir="rtl" lang="he">ספטאקורדים מוקטנים בעלי צליל משותף, <bdi dir="ltr">CT°⁷</bdi>, מקשטים את האקורד בתנועת שכנים בקולות שאינם נשארים על הצליל המשותף. שורש אקורד הפתרון נשמר תמיד כצליל ב־<bdi dir="ltr">CT°⁷</bdi>, ומכאן שמו. לפרטים על שימושו במוזיקה קלאסית מערבית, עיינו בפרק על אקורדים בעלי צליל משותף.<small class="source-references"> הפניות: <a dir="ltr" href="omt-v2-068-common-tone-chords.md" title="פרק במהדורה העברית">[1]</a> </small></li>
 </ul>
 </div>
 </div>

@@ -55,7 +55,7 @@ translation_status: beta-text-reviewed
 <p dir="rtl" lang="he">בפרלוד של שופן, פריסת הצלילים ביד שמאל מזמינה עיבוד לכלים תזמורתיים. הפתרון המוצג מחלק מחדש את החומר לשני תפקידים, ויולה וצ׳לו. גם אם בוחרים עקרונית בחלוקה מחדש, יש אפשרויות מימוש רבות. מחבר הפרק מעדיף פתרון זה משום שהוא מפריד את צלילי האקורד ה״עיקריים״ בצ׳לו מתבנית הטרצות השבורות בוויולה, ומבליט את הדיסוננס המטרי העדין הרמוז במקור: כאן <bdi dir="ltr">12/8</bdi> בצ׳לו לעומת <bdi dir="ltr">6/4</bdi> בכל שאר התפקידים.<small class="source-references"> הפניות: <a dir="ltr" href="https://viva.pressbooks.pub/app/uploads/sites/12/2019/07/Chopin-13-MG.pdf">[1]</a> </small></p>
 <p dir="rtl" lang="he">ייתכן שהבחנתם בשינוי הבולט: הסולם השתנה. השאלה אם ומתי זה מתאים תלויה בהקשר. בתזמור כל <bdi dir="ltr">24</bdi> הפרלודים מוטב לשמור על הסולמות המקוריים; בתזמור אחד או שניים יש יותר חופש. המעבר מ־<bdi dir="ltr">F♯</bdi> ל־<bdi dir="ltr">F</bdi> מתאים כאן טוב יותר לכלי המיתר, ובכלל זה מאפשר יותר מיתרים פתוחים בצ׳לו, המסייעים בביצוע קווים מסורבלים בהמשך.</p>
 <p dir="rtl" lang="he">אגב, במוזיקה מוקדמת יותר סביר יותר שיתעורר צורך לשנות סולם בין גרסת מקלדת לגרסה תזמורתית. לפחות בתקופות הבארוק והקלאסית, מלחינים השתמשו בדרך כלל במבחר סולמות מצומצם יותר ביצירות תזמורתיות מאשר במוזיקה למקלדת.</p>
-<p dir="rtl" lang="he">בדוגמה של בטהובן יש אוקטבות שבורות ביד שמאל, מספר משתנה של צלילי אקורד ביד ימין, קרשנדו, טסיטורה מתרחבת ואקורדים המסומנים <bdi dir="ltr">sfz</bdi>. בפתרון המוצג ויולה, צ׳לו, קונטרבס וטימפני חולקים צליל עוגב <bdi dir="ltr">C</bdi> בשלוש אוקטבות ובשלושה ערכי פעמה. שימו לב גם:<small class="source-references"> הפניות: <a dir="ltr" href="https://viva.pressbooks.pub/app/uploads/sites/12/2019/07/Beethoven-op13-MG.pdf">[1]</a> </small></p>
+<p dir="rtl" lang="he">בדוגמה של בטהובן יש אוקטבות שבורות ביד שמאל, מספר משתנה של צלילי אקורד ביד ימין, קרשנדו, טסיטורה מתרחבת ואקורדים המסומנים <bdi dir="ltr">sfz</bdi>. בפתרון המוצג ויולה, צ׳לו, קונטרבס וטימפני חולקים צליל פדל <bdi dir="ltr">C</bdi> בשלוש אוקטבות ובשלושה ערכי פעמה. שימו לב גם:<small class="source-references"> הפניות: <a dir="ltr" href="https://viva.pressbooks.pub/app/uploads/sites/12/2019/07/Beethoven-op13-MG.pdf">[1]</a> </small></p>
 <ul>
 <li dir="rtl" lang="he">לנקודות הוספת התפקידים: תחילה ב־<bdi dir="ltr">sfz</bdi>, ואחר כך פעמיים בתיבה הבאה, לפי הקבלות מוטיביות ותוך האצת קצב השינוי.</li>
 <li dir="rtl" lang="he">לשימוש בקרנות ב־<bdi dir="ltr">E♭</bdi> ובחצוצרות ב־<bdi dir="ltr">C</bdi>, אמצעי נפוץ אצל מלחיני התקופה שכתבו לכלי נשיפה ממתכת ״טבעיים״; למשל בסימפוניה החמישית.</li>
@@ -64,7 +64,7 @@ translation_status: beta-text-reviewed
 <p dir="rtl" lang="he">נעבור לדוגמאות רחבות יותר, ובהן מן המפורסמות ברפרטואר, ולשאלות מסוימות:</p>
 <ol>
 <li dir="rtl" lang="he">מאהלר: הסימפוניה הרביעית, פרק רביעי; שתי הגרסאות, לפסנתר ולתזמורת, מאת מאהלר.</li>
-<li dir="rtl" lang="he">באך: פרטיטה לכינור <bdi dir="ltr">BWV</bdi> <bdi dir="ltr">1006</bdi>, שתוזמרה בידי באך כפרק הראשון בקנטטה <bdi dir="ltr">29</bdi>.</li>
+<li dir="rtl" lang="he">באך: פרלוד מתוך הפרטיטה לכינור <bdi dir="ltr">BWV</bdi> <bdi dir="ltr">1006</bdi>, שתוזמר בידי באך כפרק הראשון בקנטטה <bdi dir="ltr">29</bdi>.</li>
 <li dir="rtl" lang="he">מוסורגסקי: <bdi dir="ltr">Gnomus</bdi> מתוך ״תמונות בתערוכה״, בתזמורים של ראוול וסטוקובסקי.</li>
 <li dir="rtl" lang="he">סטרווינסקי: <bdi dir="ltr">Danse Sacrale</bdi> מתוך ״פולחן האביב״; שתי הגרסאות מאת סטרווינסקי.</li>
 <li dir="rtl" lang="he">ברטוק: הקטע השמיני מתוך ״שמונה אלתורים על שירי איכרים הונגריים״, בתזמור של גות׳ם.</li>
@@ -76,16 +76,16 @@ translation_status: beta-text-reviewed
 <ul>
 <li><span dir="rtl" lang="he">בפתיחה, בעמוד הראשון ובתיבה <bdi dir="ltr">1</bdi>, יש חלוקה יפה מאוד, הרחוקה מן האפשרות הפשוטה והקלה ביותר: הוויולות מנגנות את <bdi dir="ltr">D3</bdi> לבדו, והצ׳לי מנגנים קפיצה קצרה ומהירה מ־<bdi dir="ltr">B4</bdi> ל־<bdi dir="ltr">G2</bdi> בגליסנדו ארוך. שימו לב להבדלים נוספים מתפקיד הנבל, כגון:</span><ul>
 <li dir="rtl" lang="he">כל הוראות הדינמיקה והארטיקולציה שנוספו לתפקידי המיתרים.</li>
-<li dir="rtl" lang="he">המרכיבים המאחדים: החפיפה בין תפקידי הוויולה והצ׳לו, וצליל העוגב <bdi dir="ltr">D4</bdi> בקרן, בגובה נשמע.</li>
+<li dir="rtl" lang="he">המרכיבים המאחדים: החפיפה בין תפקידי הוויולה והצ׳לו, וצליל הפדל <bdi dir="ltr">D4</bdi> בקרן, בגובה נשמע.</li>
 </ul></li>
 <li dir="rtl" lang="he">בתיבה <bdi dir="ltr">4</bdi>, עדיין בעמוד הראשון, הקלרינט השני מכפיל תחילה בדיוק את הנבל, ואז עוברים אל…</li>
 <li dir="rtl" lang="he">סימן החזרה <bdi dir="ltr">1</bdi>: תפקיד הנבל מחולק לקלרינט בס ולקלרינט השני. החלוקה דומה לפתיחה בזיווג התפקידים — ויולה וצ׳לו, לעומת קלרינט בס וקלרינט שני — ובהפרדת המקצב. פריסת גובה הצליל השתנתה, וכעת היא <bdi dir="ltr">G2–D3–B3</bdi>, והגליסנדו האקספרסיבי נעלם. הצ׳לי ״מכפילים״ את <bdi dir="ltr">G</bdi> ואת <bdi dir="ltr">D</bdi>, אך על הפעמות, ובכך ״מחמיצים״ מעט את ה־<bdi dir="ltr">D</bdi> המקורי ויוצרים אפקט הטרופוני עדין.</li>
-<li dir="rtl" lang="he">בהמשך הפרק, בעמוד הבא המסומן <bdi dir="ltr">341</bdi> בפרטיטורה וב־<bdi dir="ltr">3:28</bdi> בהקלטה, הצ׳לי מכפילים ישירות את הנבל. גרסת <bdi dir="ltr">G2–D3–B3</bdi> מאפשרת שימוש בשני מיתרים פתוחים, לפריסה נוחה ועדינה המתאימה לאווירה. הקרן האנגלית מקבלת כעת את צליל העוגב <bdi dir="ltr">D4</bdi>.</li>
+<li dir="rtl" lang="he">בהמשך הפרק, בעמוד הבא המסומן <bdi dir="ltr">341</bdi> בפרטיטורה וב־<bdi dir="ltr">3:28</bdi> בהקלטה, הצ׳לי מכפילים ישירות את הנבל. גרסת <bdi dir="ltr">G2–D3–B3</bdi> מאפשרת שימוש בשני מיתרים פתוחים, לפריסה נוחה ועדינה המתאימה לאווירה. הקרן האנגלית מקבלת כעת את צליל הפדל <bdi dir="ltr">D4</bdi>.</li>
 <li dir="rtl" lang="he">מסימן החזרה <bdi dir="ltr">12</bdi>, בזמן <bdi dir="ltr">5:19</bdi>, הנבל יורד לטסיטורה נמוכה יותר כחלק מן הדעיכה בסוף הסימפוניה. בהתאם עוברים מן הצ׳לי לקונטרבסים, המכפילים את הפעמות הראשונות בדומה לצ׳לי בסימן <bdi dir="ltr">1</bdi>. שוב יש מיתר פתוח זמין, הפעם אחד בלבד, אך המקצב פשוט יותר וללא האפקט ההטרופוני.</li>
 <li dir="rtl" lang="he">בעמוד האחרון נראים הכפלת הנבל בקונטרבס ואותו <bdi dir="ltr">E1</bdi> נמוך, המיתר הפתוח של הקונטרבס, המאפיינים את הצליל הסופי של הסימפוניה.</li>
 </ul>
 <p><iframe allowfullscreen="allowfullscreen" frameborder="0" height="152" id="oembed-1" loading="lazy" src="https://open.spotify.com/embed/track/6OirJLlESaC0kGUdVzOQIk?si=o9EPQFMUQOazBkLK-SF2lw&amp;utm_source=oembed" style="border-radius: 12px" title="דוגמת האזנה או צפייה מן המקור" width="100%"></iframe><p class="media-availability">אם הנגן או הדוגמה אינם זמינים, אפשר להשתמש בקישור למקור. זמינות המדיה תלויה בשירות החיצוני ולא אושרה בבדיקת ניגון.<a href="https://open.spotify.com/embed/track/6OirJLlESaC0kGUdVzOQIk?si=o9EPQFMUQOazBkLK-SF2lw&amp;utm_source=oembed"> פתיחת המדיה</a></p></p>
-<h2 dir="rtl" lang="he">באך: פרטיטה לכינור <bdi dir="ltr">BWV</bdi> <bdi dir="ltr">1006</bdi>, בתזמור באך כפרק הראשון בקנטטה <bdi dir="ltr">29</bdi></h2>
+<h2 dir="rtl" lang="he">באך: פרלוד מתוך הפרטיטה לכינור <bdi dir="ltr">BWV</bdi> <bdi dir="ltr">1006</bdi>, בתזמור באך כפרק הראשון בקנטטה <bdi dir="ltr">29</bdi></h2>
 <p dir="rtl" lang="he">בדף המקושר מופיעים התווים לכינור. חשבו על השאלות הבאות:<small class="source-references"> הפניות: <a dir="ltr" href="https://imslp.org/wiki/Violin_Partita_No.3_in_E_major,_BWV_1006_(Bach,_Johann_Sebastian)">[1]</a> </small></p>
 <p dir="rtl" lang="he">שאלה: כמה אפשר להפיק מקו יחיד? מה ראוי לחלץ מן המקור, ומה אפשר פשוט להוסיף?</p>
 <p dir="rtl" lang="he">פנו כעת לפתיחת הפרטיטורה התזמורתית ושימו לב:<small class="source-references"> הפניות: <a dir="ltr" href="https://imslp.org/wiki/Wir_danken_dir,_Gott,_wir_danken_dir,_BWV_29_(Bach,_Johann_Sebastian)">[1]</a> </small></p>
@@ -95,7 +95,7 @@ translation_status: beta-text-reviewed
 <li dir="rtl" lang="he">תיבה <bdi dir="ltr">4</bdi>: אסטרטגיה דומה של הכפלת חזרת הרעיון המלודי בקו הסולו, הפעם בירידה השנייה מ־<bdi dir="ltr">D</bdi>, ושוב באותה נקודת כניסה בדיוק: חלק שש־עשרה שני בפעמה.</li>
 <li dir="rtl" lang="he">תיבות <bdi dir="ltr">9–12</bdi>: הבלטת התנועה המלודית בשמיניות באמצעות טרצות מקבילות מעליה ומתחתיה לסירוגין, תיבה אחר תיבה: מעל בתיבות <bdi dir="ltr">9</bdi> ו־<bdi dir="ltr">11</bdi>, מתחת בתיבות <bdi dir="ltr">10</bdi> ו־<bdi dir="ltr">12</bdi>. תיבות <bdi dir="ltr">10</bdi> ו־<bdi dir="ltr">12</bdi> דומות גם למקצב הפתיחה, אם כי לא בהכרח לקו המתאר שלו.</li>
 <li dir="rtl" lang="he">תיבות <bdi dir="ltr">14–16</bdi>: תהליך דומה, כולו מתחת לקו הסולו, אך לסירוגין בטרצות ובסקסטות — למעשה ״החלפת״ <bdi dir="ltr">F♯</bdi> ו־<bdi dir="ltr">D</bdi> בין הסולן לתזמורת.</li>
-<li dir="rtl" lang="he">תיבות <bdi dir="ltr">13</bdi> ו־<bdi dir="ltr">16</bdi>: צליל העוגב <bdi dir="ltr">D</bdi> בקו הסולו בתיבה <bdi dir="ltr">13</bdi> הופך לצליל עוגב נפרד בבס בתיבה <bdi dir="ltr">16</bdi>.</li>
+<li dir="rtl" lang="he">תיבות <bdi dir="ltr">13</bdi> ו־<bdi dir="ltr">16</bdi>: צליל הפדל <bdi dir="ltr">D</bdi> בקו הסולו בתיבה <bdi dir="ltr">13</bdi> הופך לצליל פדל נפרד בבס בתיבה <bdi dir="ltr">16</bdi>.</li>
 <li dir="rtl" lang="he">תיבה <bdi dir="ltr">20</bdi>: האקורדים התזמורתיים משמיעים יחד את ההרמוניות של מעגל הקווינטות ומצמצמים את הרמות המטריות בתזמורת לרמת התיבה בלבד.</li>
 </ul>
 <p dir="rtl" lang="he">בסיכום, שימו לב:</p>
@@ -144,8 +144,8 @@ translation_status: beta-text-reviewed
 </ul>
 <p dir="rtl" lang="he">תיבה <bdi dir="ltr">38</bdi>: <bdi dir="ltr">meno mosso</bdi></p>
 <ul>
-<li dir="rtl" lang="he"><bdi dir="ltr">M</bdi>: כתיבה מקבילה איטית, עם <bdi dir="ltr">E♭</bdi> נמוך כמעין צליל עוגב המזמין הפרדה.</li>
-<li dir="rtl" lang="he"><bdi dir="ltr">R</bdi> ו־<bdi dir="ltr">S</bdi>: אכן מייחדים תפקיד לצליל העוגב <bdi dir="ltr">E♭</bdi> בלבד.</li>
+<li dir="rtl" lang="he"><bdi dir="ltr">M</bdi>: כתיבה מקבילה איטית, עם <bdi dir="ltr">E♭</bdi> נמוך כמעין צליל פדל המזמין הפרדה.</li>
+<li dir="rtl" lang="he"><bdi dir="ltr">R</bdi> ו־<bdi dir="ltr">S</bdi>: אכן מייחדים תפקיד לצליל הפדל <bdi dir="ltr">E♭</bdi> בלבד.</li>
 <li dir="rtl" lang="he"><bdi dir="ltr">S</bdi>, סימן <bdi dir="ltr">2</bdi>: מוסיף סימני התרחבות והצטמצמות המגיעים לשיא באמצע התיבה.</li>
 </ul>
 <p dir="rtl" lang="he">תיבה <bdi dir="ltr">60</bdi></p>
@@ -222,7 +222,7 @@ translation_status: beta-text-reviewed
 <li dir="rtl" lang="he">תיבה <bdi dir="ltr">35</bdi>: המרקם והרגיסטר מתפתחים, ובייחוד מתרחב השימוש בכלי הנשיפה מעץ.</li>
 <li dir="rtl" lang="he">תיבה <bdi dir="ltr">43</bdi>: הבסון והקונטרבסון חולקים את קפיצות האוקטבה של המקור; הקונטרבסים מחברים ביניהם מעט באמצעות גרסה בחצי טון.</li>
 <li dir="rtl" lang="he">תיבה <bdi dir="ltr">46</bdi>: האוקטבה הגבוהה מאפשרת חזרה לגוון ולמחווה מוקדמים: ההרמוניה הגבוהה <bdi dir="ltr">E</bdi> בכינורות, כמחווה קלילה וחטופה.</li>
-<li dir="rtl" lang="he">תיבה <bdi dir="ltr">48</bdi>: שוב ״קו״ הבס מופרד בין צליל עוגב <bdi dir="ltr">F</bdi> לתפקיד הנע.</li>
+<li dir="rtl" lang="he">תיבה <bdi dir="ltr">48</bdi>: שוב ״קו״ הבס מופרד בין צליל פדל <bdi dir="ltr">F</bdi> לתפקיד הנע.</li>
 <li dir="rtl" lang="he">תיבה <bdi dir="ltr">51</bdi>: מגוון פתרונות למחוות ״התקף והחזקה״ הברורה. גווני הסולו נשמרים כדי לספק רציפות ולמנוע תחושת קיטוע רבה מדי.</li>
 <li dir="rtl" lang="he">תיבה <bdi dir="ltr">53</bdi>: האינוונציה הדו־קולית, עם אוקטבות כפולות מדי פעם, היא חלומו של מתזמר. הטרומבונים במרכז, והקרנות מבליטות חילופים ברבעים כמעין צלצול פעמונים. בכל תיבה שנייה מצטרף, באופן מתאים, פעמון צינורי.</li>
 <li dir="rtl" lang="he">תיבה <bdi dir="ltr">63</bdi>: השינויים בתפקידי הקרנות מבליטים את ההאצה המקצבית.</li>
@@ -237,4 +237,4 @@ translation_status: beta-text-reviewed
 <li dir="rtl" lang="he">במקור נכתב: ״בקרוב״; מטלות טרם נוספו לגרסת המקור שנבדקה.</li>
 </ol>
 <hr class="before-footnotes clear"/><div class="footnotes"><ol><li dir="rtl" id="footnote-2268-1" lang="he">למשל, ראו הקדמת רימסקי־קורסקוב ל״עקרונות התזמור״, משנת <bdi dir="ltr">1891</bdi> לפי המקור. ↵<small class="source-references"> הפניות: <a dir="ltr" href="#return-footnote-2268-1">[1]</a> </small></li></ol></div>
-<p class="editorial-note">הערת עריכה: נשמרו הערות העבודה המקוטעות שבמקור בתיבות 24 ו־65; הן אינן הוראות ביצוע שהושלמו בעריכה. סימון C0 בתיאור תיבה 1 נשמר כפי שנכתב במקור, וטרם אומת מול פרטיטורת התזמור.</p></section>
+<p class="editorial-note">הערת המתרגם: הסינפוניה לקנטטה 29 מעבדת את הפרלוד בלבד, לא את הפרטיטה כולה. צליל פדל הוא צליל קבוע, מוחזק או חוזר, שאינו מציין בהכרח עוגב או דוושה. הערת עריכה: נשמרו הערות העבודה המקוטעות שבמקור בתיבות 24 ו־65; הן אינן הוראות ביצוע שהושלמו בעריכה. סימון C0 בתיאור תיבה 1 נשמר כפי שנכתב במקור, וטרם אומת מול פרטיטורת התזמור.</p></section>

@@ -22,7 +22,7 @@ translation_batch: 15
 
 ### מהלך פלגלי כפול {#double-plagal-progression}
 
-המהלך ״הפלגלי הכפול״ (double-plagal progression), [מונח של Walter Everett](http://www.mtosmt.org/issues/mto.04.10.4/mto.04.10.4.w_everett.html), מרחיב את המהלך הפלגלי שלעיל ומוסיף את האקורד ״IV/IV״ לפני IV. בפשטות, זהו bVII-IV-I, או VII-iv-I במינור. ככל הנראה הדוגמה המפורסמת ביותר היא הקודה של ״Hey Jude״ של The Beatles, המובאת כאן בביצוע Wilson Pickett:
+המהלך ״הפלגלי הכפול״ (double-plagal progression), [מונח של Walter Everett](http://www.mtosmt.org/issues/mto.04.10.4/mto.04.10.4.w_everett.html), מרחיב את המהלך הפלגלי שלעיל ומוסיף את האקורד ״IV/IV״ לפני IV. הערת המתרגם: IV/IV הוא אקורד הדרגה הרביעית ביחס לדרגה הרביעית של הסולם הראשי, ולא סימון היפוך. בפשטות, זהו bVII-IV-I, או VII-iv-I במינור. ככל הנראה הדוגמה המפורסמת ביותר היא הקודה של ״Hey Jude״ של The Beatles, המובאת כאן בביצוע Wilson Pickett:
 
 <iframe title="דוגמה מוזיקלית להאזנה — מהלכים פלגליים" src="https://embed.spotify.com/?uri=spotify:track:1MMp1H2Kib2BCDtdL5nL63" width="300" height="80" frameborder="0" allowtransparency="true"></iframe><br>
 
